@@ -4,14 +4,14 @@ import { Toaster } from 'react-hot-toast';
 
 
 export default function App(){
-    const handleSearch = (query: string)=>{
+    // const handleSearch = (query: string)=>{
 
-    }
+    // }
 
 return(
     <div className={css.app}>
         <Toaster/>
-    <SearchBar onSubmit={handleSearch}/>
+    {/* <SearchBar onSubmit={}}/> */}
     </div>
 )
 }
